@@ -1,0 +1,291 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+/* ^ all ^ */
+
+#navigation{
+    width: 100%;
+    height: 10vh;
+    background-color: saddlebrown;
+    display: flex;
+    padding: 16px;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+#logo img{
+    width: 70px;
+    height: 70px;
+}
+
+#menus-container{
+    width: 50%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#menus-container a{
+    color: #ffc772;
+    font-size: 25px;
+    padding: 10px;
+    cursor: pointer;
+    transition: all ease-in 150ms;
+}
+
+#menus-container a:hover{
+    padding-top: 3px;
+}
+
+/* ^ navigation ^ */
+
+#hero{
+    width: 100%;
+    height: 90vh;
+    background-image: url("images/hero-image.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#hero:before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 90vh;
+    background-color: black;
+    opacity: 40%;
+    z-index: 1;
+}
+
+#entry{
+    display: flex;
+    flex-direction: column;
+    padding:30px;
+    text-align: center;
+    font-size: 30px;
+    z-index: 2;
+}
+
+#entry h2{
+    line-height: 70px;
+    font-size: 50px;
+    color: #ffc772;
+}
+
+#entry p{
+    font-size: 25px;
+    color: white;
+}
+
+/* ^ hero ^ */
+
+#about-us{
+    padding-top: 48px;
+    padding-bottom: 64px;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+}
+
+#about-us-text{
+    color: #556B2F;
+    text-align: center;
+    padding-bottom: 30px;
+    font-size: 40px;
+}
+
+#about-us-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 32px;
+}
+
+#about-us-picture{
+    width: 40%;
+}
+
+#about-us-picture img{
+    width: 100%;
+    height: 100%;
+}
+
+#content{
+    padding-top: 40px;
+    text-align: left;
+    line-height: 30px;
+    width: 40%;
+    margin-left: 10px;
+    font-size: 20px;
+    color: #ffc772;
+}
+
+/* ^ About us ^ */
+
+#event-main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    padding-bottom: 30px;
+    padding-top: 48px;
+}
+
+#event-main h1{
+    color: #556B2F;
+    background-color: black;
+    width: 100%;
+    text-align: center;
+    padding-top: 22px;
+    padding-bottom: 70px;
+    font-size: 40px;
+}
+
+#events-container{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.events{
+    width: 30%;
+    height: 60vh;
+    border: 1px solid saddlebrown;
+    background-color: saddlebrown;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.event-picture-container{
+    width: 100%;
+    height: 30vh;
+}
+
+.event-picture{
+    width: 100%;
+    height: 100%;
+}
+
+.event-name{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 20px;
+    color: #ffc772;
+}
+
+.event-text-container p{
+    text-align: center;
+    font-size: 25px;
+    cursor: pointer;
+    color: white;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+.event-text-container p::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    height: 2px;
+    width: 24px;
+    background-color: white;
+    transition: all ease-in 150ms;
+}
+
+.event-text-container p:hover::before {
+    width: 48px;
+}
+
+.devider{
+    border: none;
+    background-color: saddlebrown;
+    width: 45%;
+    height: 3px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ^ events ^ */
+
+#contact-main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    padding-top: 30px;
+}
+
+#contact-main h1{
+    text-align: center;
+    padding: 20px 0;
+    font-size: 30px;
+    color: #556B2F;
+}
+
+#contact{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#media{
+    display: flex;
+    justify-content: space-evenly;
+    width: 30%;
+}
+
+#mail-number{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 30%;
+    height: 50px;
+}
+
+#mail-number p{
+    color: white;
+    font-size: 20px;
+}
+
+.images{
+    width: 64px;
+    height: 64px;
+}
+
+#footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.learn-more-event{
+    color: white;
+    text-decoration: none;
+}
+
+
+
